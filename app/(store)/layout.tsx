@@ -5,6 +5,7 @@ import { CartSheet } from "@/components/cart-sheet";
 import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { SidebarProvider } from "@/components/ui/sidebar";
+import { WebMcpTools } from "@/components/webmcp-tools";
 
 export default function StoreLayout({
   children,
@@ -24,6 +25,7 @@ export default function StoreLayout({
         <AgentPanelSync />
       </SidebarProvider>
       <CartSheet />
+      <WebMcpTools />
     </CartProvider>
   );
 }

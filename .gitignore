@@ -26,3 +26,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+/.swc
+
+# graft's local graph cache — regenerable, not committed (run `graft build`).
+/graft/

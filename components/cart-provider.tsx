@@ -28,6 +28,8 @@ interface CartContextType {
   addToCart: (product: Product, quantity: number) => void
   removeFromCart: (productId: string) => void
   updateQuantity: (productId: string, quantity: number) => void
+  // Show a cart the server already returned (used by the WebMCP cart tools).
+  replaceCart: (cart: CartWithProducts) => void
 }
 
 const CartContext = createContext<CartContextType | undefined>(undefined)
@@ -198,6 +200,7 @@ export function CartProvider({ children }: CartProviderProps) {
         addToCart,
         removeFromCart,
         updateQuantity,
+        replaceCart: setCart,
       }}
     >
       {children}
